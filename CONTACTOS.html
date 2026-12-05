@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KREA</title>
+    <link rel="stylesheet" href="CSS/estilo.css">
+    <link rel="stylesheet" href="CSS-FOOTER/footer.css">
+    <link rel="stylesheet" href="CSS/estilo-contacto.css">
+</head>
+<body>
+
+    <header class="barra-navegacion">
+  <a href="#" class="logo-krea">
+    <img src="IMG/logotipo.png" width="85px" alt="Krea">
+  </a>
+
+  <nav class="menu-central">
+    <a href="index.html">Inicio</a>
+    <a href="TIENDA.html">Tienda</a>
+  
+    <a href="NOSOTROS.html">Nosotros</a>
+    <a href="CONTACTOS.html">Contactos</a>
+  </nav>
+
+
+  <div class="espaciador-derecho" aria-hidden="true"></div>
+</header>
+
+     <section class="seccion-pedidos" id="contactos">
+  <div class="contenedor-pedidos">
+    <h2 class="titulo-pedidos">DINOS TUS PEDIDOS</h2>
+    <p class="subtitulo-pedidos">Completa nuestro formulario y dinos qué pedido nos encargas</p>
+
+    <form class="formulario-pedidos" id="form-pedidos">
+      
+      <!-- Fila 1: Nombre Completo -->
+      <div class="campo-form">
+        <label for="nombre-cliente">Nombre Completo:</label>
+        <input type="text" id="nombre-cliente" name="nombre" placeholder="Ej. María Fernanda Torres" required>
+      </div>
+
+      <!-- Fila 2: Número de Teléfono y Correo lado a lado -->
+      <div class="fila-doble">
+        <div class="campo-form">
+          <label for="telefono-cliente">Número de Teléfono:</label>
+          <input type="tel" id="telefono-cliente" name="telefono" placeholder="Ej. 987 654 321" required>
+        </div>
+
+        <div class="campo-form">
+          <label for="correo-cliente">Correo:</label>
+          <input type="email" id="correo-cliente" name="correo" placeholder="Ej. maria@correo.com" required>
+        </div>
+      </div>
+
+      <!-- Fila 3: Dinos tu pedido -->
+      <div class="campo-form">
+        <label for="detalle-pedido">Dinos tu pedido:</label>
+        <textarea id="detalle-pedido" name="pedido" rows="5" placeholder="Cuéntanos qué manualidad deseas, colores, medidas o fecha aproximada..." required></textarea>
+      </div>
+
+      <!-- Botón ancho Enviar -->
+      <button type="submit" class="boton-enviar-pedido">Enviar</button>
+
+      <!-- Mensaje de confirmación al enviar -->
+      <p class="mensaje-exito" id="mensaje-exito" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<script>
+  const formPedidos = document.getElementById('form-pedidos');
+  const mensajeExito = document.getElementById('mensaje-exito');
+
+  formPedidos.addEventListener('submit', (evento) => {
+    evento.preventDefault();
+    const nombre = document.getElementById('nombre-cliente').value.trim();
+
+    mensajeExito.textContent = `¡Gracias, ${nombre}! Hemos recibido tu pedido y te responderemos pronto.`;
+    formPedidos.reset();
+  });
+</script>
+
+<br>
+    <br>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-row">
+                <div class="footer-link">
+                    <img src="IMG/logotipo.png" width="100%">
+                </div>
+                <div class="footer-link">
+                    <h4>REDES SOCIALES</h4>
+                    <ul>
+                        <li><a href="https://www.facebook.com/?locale=es_LA" target="_blank">
+                            <img src="IMG/facebook.png" width="10%">Siguenos
+                        </a></li>
+                        <li><a href="https://www.instagram.com/?hl=es-la" target="_blank">
+                            <img src="IMG/instagram.png" width="10%">Siguenos
+                        </a></li>
+                        <li><a href="https://web.whatsapp.com/" target="_blank">
+                            <img src="IMG/whapsapp.png" width="10%">Siguenos
+                        </a></li>            
+                    </ul>
+                </div>
+                <div class="footer-link">
+                    <h4>ENLACES RAPIDOS</h4>
+                    <ul>
+                        <li><a href="index.html" target="_self">
+                            Inicio
+                        </a></li>
+                        <li><a href="TIENDA.html" target="_self">
+                            Tienda
+                        </a></li>
+                        
+                        <li><a href="NOSOTROS.html" target="_self">
+                            Nosotros
+                        </a></li>
+                        <li><a href="CONTACTOS.html" target="_self">
+                            Contactos
+                        </a></li>            
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
