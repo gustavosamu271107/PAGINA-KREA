@@ -1,0 +1,193 @@
+body{
+    font-family: sans-serif;
+    font-size: 18px;
+    background: rgba(255, 213, 149, 0.645)
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.seccion-detalle-producto {
+  background-color: #f3ede6;
+  padding: 60px 20px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.tarjeta-detalle {
+  max-width: 980px;
+  margin: 0 auto;
+  background-color: #a69d8d; /* Tono arena/oliva suave inspirado en tu boceto */
+  border-radius: 26px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 42% 58%;
+  box-shadow: 0 10px 30px rgba(31, 26, 23, 0.08);
+}
+
+/* Bloque izquierdo de imagen con borde redondeado interior igual al wireframe */
+.detalle-imagen {
+  background-color: #e6dfd5;
+  border-radius: 26px;
+  overflow: hidden;
+  min-height: 440px;
+}
+
+.detalle-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Bloque derecho de información */
+.detalle-contenido {
+  padding: 40px 44px;
+  color: #1f1a17;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.detalle-titulo {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+  line-height: 1.2;
+}
+
+.detalle-precio {
+  display: inline-block;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #8c4d19;
+  padding: 4px 14px;
+  border-radius: 50px;
+  margin-bottom: 18px;
+}
+
+.detalle-descripcion {
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #26211e;
+  margin: 0;
+}
+
+/* Sección inferior: Opciones de Personalización */
+.detalle-personalizacion h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(31, 26, 23, 0.18);
+}
+
+.campo-opcion {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.etiqueta-opcion {
+  font-size: 0.98rem;
+  font-weight: 500;
+  min-width: 135px;
+}
+
+/* Bolitas de selección de color */
+.selector-colores {
+  display: flex;
+  gap: 10px;
+}
+
+.color-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.activo {
+  border-color: #26211e;
+  box-shadow: 0 0 0 2px #f3ede6;
+  transform: scale(1.12);
+}
+
+/* Selector numérico de cantidad (- 1 +) */
+.control-cantidad {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f7f5f0;
+  border-radius: 50px;
+  padding: 4px;
+}
+
+.btn-cant {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background-color: transparent;
+  color: #1f1a17;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cant:hover {
+  background-color: #e6dfd5;
+}
+
+.control-cantidad input {
+  width: 40px;
+  border: none;
+  background: transparent;
+  text-align: center;
+  font-family: inherit;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #1f1a17;
+}
+
+.boton-encargar {
+  margin-top: 8px;
+  width: 100%;
+  background-color: #26211e;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 24px;
+  font-family: inherit;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton-encargar:hover {
+  background-color: #3d3530;
+  transform: translateY(-2px);
+}
+
+
+@media (max-width: 780px) {
+  .tarjeta-detalle {
+    grid-template-columns: 1fr;
+  }
+
+  .detalle-imagen {
+    min-height: 290px;
+  }
+
+  .detalle-contenido {
+    padding: 28px 24px;
+  }
+}
